@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model ExFormulariosModels.Models.Aluno
+
+<div class="container mt-4">
+
+    <h1>Cadastro de Alunos  </h1>
+    <p class="text-muted">
+        Preencha os dados abaixo.
+    </p>
+    <form asp-action="Cadastrar" method="post">
+
+        <div class="mb-3">
+            <label asp-for="nome" class="form-label">Nome</label>
+            <input asp-for="nome" type=" text" class="form-control">
+            <span asp-validation-for="nome"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="curso" class="form-label">Curso</label>
+            <input asp-for="curso" class="form-control" />
+            <span asp-validation-for="curso"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="email">Email</label>
+            <input asp-for="email" type="email" class="form-control" id="email" aria-describedby="emailHelp" placeholder="Enter email">
+            <span asp-validation-for="email"></span>
+
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="RA" class="form-label">Nº de Registro</label>
+            <input asp-for="RA" type="text" class="form-control" maxlength="10">
+            <span asp-validation-for="RA"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="dataNascimento" class="form-label">Data de Nascimento</label>
+            <input asp-for="dataNascimento" type="date" class="form-control" id="dataNascimento" name="DataNascimento">
+            <span asp-validation-for="dataNascimento"></span>
+        </div>
+
+
+        <button type="submit" class="btn btn-primary">
+            Cadastrar
+        </button>
+    </form>
+</div>

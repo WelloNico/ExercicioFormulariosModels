@@ -1,0 +1,25 @@
+﻿@model ExFormulariosModels.Models.Aluno
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+}
+
+
+<div class="alert alert-success" role="alert">
+    <h1>Cadastro realizado com sucesso!</h1>
+</div>
+
+
+<p><strong>Nome:</strong> @Model.nome</p>
+<p><strong>Curso:</strong> @Model.curso</p>
+<p><strong>Email:</strong> @Model.email</p>
+<p><strong>RA:</strong> @Model.RA</p>
+<p><strong>Data de Nascimento:</strong> @Model.dataNascimento</p>
+
+
+<div class="mt-3">
+    <a asp-controller="Aluno" asp-action="Cadastrar" class="btn btn-primary"> Cadastrar outro</a>
+</div>
